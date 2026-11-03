@@ -1,5 +1,5 @@
 /**
- * Google Apps Script for Bangalore Realty Tracker (Realty Pulse - Oct)
+ * Google Apps Script for Bangalore Realty Tracker (Realty Pulse - Nov)
  * 
  * Web App deployment endpoint to handle POST requests from Python scripts.
  * Populates market indices (NIFTY 50, SENSEX, NIFTY REALTY) and 12 realty stocks.

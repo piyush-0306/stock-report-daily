@@ -63,10 +63,10 @@
   ],
   "google_sheets": {
     "method": "web_app",
-    "web_app_url": "https://script.google.com/macros/s/AKfycbxbTlJlI0_SbzYeX0w8PZojsb9yAuovtHD88qHGYBKCOKwrS8QErcNbhiaA4Tu0k75k/exec",
+    "web_app_url": "https://script.google.com/macros/s/AKfycbwGUvCvT1oabma0B7LVKghl0-fPgeypi60VjZphVb1EjZdNGjqL4xY4m6fUP3wgwRID/exec",
     "service_account_json_path": "credentials.json",
-    "spreadsheet_name": "Realty Pulse - Oct",
-    "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1YmbT6-Wj21ztWDzJVHz9jHv_a_ehvFCjLGk0sCWAdgk/edit?usp=sharing",
+    "spreadsheet_name": "Realty Pulse - Nov",
+    "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1feg4GL3GfacnG0YrPr9HhYc5xazI0gx15B-zXQEtifc/edit?usp=sharing",
     "sheet_name": "Sheet1"
   }
 }
