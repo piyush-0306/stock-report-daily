@@ -63,10 +63,10 @@
   ],
   "google_sheets": {
     "method": "web_app",
-    "web_app_url": "https://script.google.com/macros/s/AKfycbwGUvCvT1oabma0B7LVKghl0-fPgeypi60VjZphVb1EjZdNGjqL4xY4m6fUP3wgwRID/exec",
+    "web_app_url": "https://script.google.com/macros/s/AKfycbw-JgCUEQ4Xr1D9IEG4kiCgkg-JzDbP3j_O6q99mFGH9a4QT85tvyLdGQVQB_MipzU/exec",
     "service_account_json_path": "credentials.json",
     "spreadsheet_name": "Realty Pulse - Nov",
-    "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1feg4GL3GfacnG0YrPr9HhYc5xazI0gx15B-zXQEtifc/edit?usp=sharing",
+    "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1a1Bnia2nutq2LduTRGUb9RMA8X5115A-dEgyXoLfcGE/edit?usp=sharing",
     "sheet_name": "Sheet1"
   }
 }
